@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 "hello git"
+=======
+hello git
+>>>>>>> 856fbf6 (added hello.txt)
